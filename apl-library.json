@@ -1,0 +1,20 @@
+{
+  "name": "django_opensearch_dsl_filtering",
+  "package": "django-opensearch-dsl-filtering",
+  "version": "1.0.0",
+  "title": "مكتبة django_opensearch_dsl_filtering للغة APL",
+  "description": "مكتبة django_opensearch_dsl_filtering للغة APL. كلمات عربية للغة APL تلف حزمة django_opensearch_dsl_filtering.",
+  "entry": "django_opensearch_dsl_filtering_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-opensearch-dsl-filtering"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_opensearch_dsl_filtering"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_opensearch_dsl_filtering"
+}
