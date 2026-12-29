@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة django_opensearch_dsl_filtering للغة APL
 
 مكتبة django_opensearch_dsl_filtering للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_opensearch_dsl_filtering`.
